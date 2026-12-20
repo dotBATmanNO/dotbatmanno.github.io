@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>gotta.no</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="/css/bootstrap.min.css" rel="stylesheet">
+  <script src="/js/bootstrap.bundle.min.js"></script>
+
+  <link rel="stylesheet" href="/css/gotta-style.css">
+
+  <script>
+    function fnToggleDark()
+    {
+      if (document.documentElement.getAttribute('data-bs-theme') == 'dark') 
+      {
+        document.documentElement.setAttribute('data-bs-theme','light')
+      }
+      else 
+      {
+        document.documentElement.setAttribute('data-bs-theme','dark')
+      }  
+    }
+  </script>
+  <style>
+   .placeholdimg {
+     height: 150px;
+     background: #aaa;
+   }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-sm bg-dark navbar-dark sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/img/linkchain_400x400.jpeg">
+      <img src="/img/linkchain_400x400.jpeg" alt="dotBATman Logo" style="width:40px;" class="rounded-pill"> 
+    </a>
+    <span class="navbar-text" style="text-align: left;">gotta.no > introtake#004&nbsp;
+      <svg onclick="fnToggleDark()" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" class="bi bi-circle-half" viewBox="0 0 16 16">
+        <title>Toggle Dark Mode</title>
+        <path d="M8 15A7 7 0 1 0 8 1zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16"/>
+      </svg>
+    </span>
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link active" href="https://bsky.app/profile/dotbatman.com"><img src="/img/bluesky.svg" alt="Bluesky logo" style="width:16px;" />&nbsp;dotBATman</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="/index.html">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="/introtake/index.html">IntroTake</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-sm-8" style="text-align: left;">
+      <h2 id="IT001">IntroTake #004</h2>
+      <h5>Maturity!&nbsp;<span class="badge bg-secondary">December 2026 - draft</span></h5>
+      
+      <blockquote class="blockquote">"If I have seen further, it is by standing on the shoulders of giants."</blockquote>
+      <blockquote class="blockquote-footer">Isaac Newton, letter to Robert Hooke (1675)</blockquote>
+      
+      <p>I have heard the "Standing on the shoulders of giants" quote in InfoSec for quite some time. And I love how this communicates the sharing and collaboration in our field.</p>
+      <p>I recently coined my own variant, in response to the increase in information security incidents:</p>
+
+      <blockquote class="blockquote">"Standing on the shoulders of --- technical debt."</blockquote>
+      <blockquote class="blockquote-footer">myself, 2026.</blockquote>
+      
+      <p>We have gotten where we are today, </p>
+          <blockquote class="blockquote">
+        "If I have seen further, it is by standing on the shoulders of giants."
+      </blockquote>
+      <blockquote class="blockquote-footer">
+        [1] Isaac Newton, letter to Robert Hooke (1675)
+      </blockquote>
+
+      <p>
+        I have heard the "standing on the shoulders of giants" quote used in
+        InfoSec for some time. Recently, in response to the rise in information
+        security incidents, I came up with my own variation:
+      </p>
+
+      <blockquote class="blockquote">
+        "Standing on the shoulders of&hellip; technical debt?"
+      </blockquote>
+      <blockquote class="blockquote-footer">Tor Vigesdal, 2026</blockquote>
+
+      <p>
+        This simply refers to the fact that We have gotten to where we are today by building on what came before.
+        And sometimes, what we are standing on was a great innovation at the time.
+        What we have to own up to is that these innovations have become today's technical debt.
+      </p>
+
+      <p>
+        And Microsoft is being refreshingly blunt in its latest guidance on dealing with AI-assisted cyberattacks:
+      </p>
+
+      <blockquote class="blockquote">
+        "We need to address technical debt, insecure development processes, and poor security hygiene."
+      </blockquote>
+      <blockquote class="blockquote-footer">[2] Microsoft, 2026</blockquote>
+
+      <p>
+        And they have a point. When attackers can use AI to identify and exploit
+        weaknesses at a pace unlike anything we have seen before, the time we
+        take to detect, assess, and address vulnerabilities becomes increasingly
+        important.
+      </p>
+
+      <p>
+        The post is written for technical system owners, IT, and Security.
+        But does this audience actually have the authority to make the decisions required?
+      </p>
+
+      <p>
+        To clarify who is really responsible for addressing this, we need to
+        bring more nuance to the discussion about technical debt. 
+        Technology now considered old and vulnerable may once have been exactly what enabled
+        an organization to grow, streamline its processes, and create new services to reach new markets.
+      </p>
+
+      <p>
+        Adopting it was not necessarily a mistake &mdash; in fact, it probably got done because it
+        helped us move forward. The risk assessment returned favorable at the time, we did this willingly.
+        However, we may have underestimated the long-term risks when we failed to follow up,
+        because we have to manage what we have built.
+      </p>
+
+      <p>
+        <strong>
+          And no, I do not mean the organization can hand all responsibility over to the IT department!
+        </strong>
+      </p>
+
+      <p>
+        ITIL, the NIST Cybersecurity Framework, and ISO 27001 give us a solid
+        foundation, from different perspectives, for understanding why
+        ownership, risk management, and lifecycle management need to work
+        together.
+      </p>
+
+      <ul>
+        <li>We need to know which systems, services, and information assets we have.</li>
+        <li>
+          We need to understand ownership and the dependencies between systems,
+          services, and business processes.
+        </li>
+        <li>
+          We need to assess risk throughout the entire lifecycle, not just when
+          a solution is first introduced.
+        </li>
+        <li>
+          We need to maintain, update, and adapt security measures as
+          circumstances change.
+        </li>
+        <li>We need to plan how solutions will eventually be replaced or retired.</li>
+      </ul>
+
+      <p>
+        This is about being able to make good decisions and inform and involve the people
+        affected &mdash; even when there is not time to start looking for the answers.
+      </p>
+
+      <h3>When security requires downtime</h3>
+
+      <p>
+        One consequence of AI-assisted attacks is that we may need to become
+        more willing to restrict access to vulnerable services while we wait
+        for security updates. Fortunately, Microsoft also addresses this:
+        containment.
+      </p>
+
+      <p>
+        That may mean tighter access controls, temporary isolation, or, in some
+        cases, taking a service offline when the threat landscape warrants it.
+        At the same time, we need to work systematically to reduce our attack
+        surface &mdash; and that is best done during "peacetime."
+      </p>
+
+      <p>
+        These decisions need to be grounded in the organization. IT and Security
+        can recommend measures, but the people who own the services and
+        processes need to understand and manage the consequences.
+      </p>
+
+      <p>
+        And this is where I like an expression I have seen used during
+        maintenance work in New Orleans:
+      </p>
+
+      <p><strong>Pardon our progress!</strong></p>
+
+      <p>
+        When an elevator needs replacing, people may have to take the stairs
+        for a while. But of course, we also need to plan for those who cannot
+        take the stairs.
+      </p>
+
+      <p>
+        The same applies to digital services. Good security requires risk
+        awareness, communication, and making appropriate arrangements for the
+        organization.
+      </p>
+
+      <ul>
+        <li>
+          System owners need the time and resources to understand and manage
+          their solutions.
+        </li>
+        <li>
+          Process owners need to understand their dependencies and take
+          responsibility for the consequences of necessary measures.
+        </li>
+        <li>
+          Leadership needs to ensure that maintenance, risk assessments, and
+          necessary modernization are genuinely prioritized.
+        </li>
+      </ul>
+
+      <p><strong>My perhaps slightly blunt challenge:</strong></p>
+
+      <p>
+        When we introduce a new solution, we should also have a plan for how it
+        will be managed, developed further, replaced, and eventually retired.
+      </p>
+
+      <p>The plan can change. It probably will.</p>
+
+      <p>
+        But the worst thing we can do is create something the organization
+        comes to depend on without anyone taking responsibility for its entire
+        lifecycle.
+      </p>
+
+      <p>
+        Technical debt is not necessarily the problem.
+        <strong>
+          A lack of ownership and active management of technical debt is.
+        </strong>
+      </p>
+
+      <p>
+        What do you think? Are we good enough at prioritizing maintenance and
+        retirement, or does new development still get most of the attention?
+      </p>
+
+      <p>
+        #CyberSecurity #TechnicalDebt #RiskManagement #ITGovernance #AI
+      </p>
+
+      <p>
+        <em>
+          This post is based on a text I originally wrote for internal sharing.
+          It was later revised with the help of AI, then further developed and
+          adapted by me for LinkedIn.
+        </em>
+      </p>
+    
+    </div>
+    <div class="col-4">
+      <img class="img-fluid" style="max-height: 150px;max-width: 150px;" src="/introtake/it004/it004.jpg" alt="it004 by Copilot">
+      <h4>Fun Facts:</h2>
+        <p>&nbsp;<br />
+        &nbsp;</p>
+        <p>&mdash;</p>
+        <p>&nbsp;</p>
+        <ul>
+          <li>&nbsp;</li>
+        </ul>  
+    </div>  
+  </div>
+  <h3>Read more:</h3>
+  <ol>
+    <li>
+      [1] <a href="https://en.wikipedia.org/wiki/">https://en.wikipedia.org/wiki/</a> - 
+    </li>
+    <li>
+      [2] <a href="https://en.wikipedia.org/wiki/">https://en.wikipedia.org/wiki/</a> - 
+    </li>
+  </ol>
+  #Maturity #InfoSec #ThreatLandscape
+
+</div>
+
+<div class="mt-5 p-4 bg-dark text-white text-center">
+  <p><em>Tor Vigesdal - 2026</em></p>
+</div>
+
+<script src="/js/gotta-link-ext.js"></script>
+
+</body>
+</html>
